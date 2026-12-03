@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Tideline",
+    "slug": "tideline-appearance",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.tideline.appearance"
+    },
+    "ios": {
+      "bundleIdentifier": "com.tideline.appearance"
+    }
+  }
+}
